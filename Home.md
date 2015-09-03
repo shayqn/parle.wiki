@@ -11,8 +11,8 @@
 - [ ] Comment CSS
 - [ ] Comment JS
 - [ ] Implement browserify/code compilation
-- [ ] *Convert to SASS*
-- [ ] *Reorganize JS files*
+- [ ] (*Convert to SASS*)
+- [ ] (*Reorganize JS files*)
 
 **Back-End**
 
@@ -36,9 +36,11 @@
 - [ ] Save previous states
 - [ ] Link to backend fuzzy search
 - [ ] React Native?
+- [ ] Improve initial results list mechanism
 
 **Back-End**
 
 - [ ] Implement fuzzy search/more robust secondary search call
+- [ ] Improve initial results list mechanism
 
 (*Optional*)
