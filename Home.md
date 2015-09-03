@@ -29,7 +29,7 @@
 - [ ] Choose and register a name/domain
 - [ ] Integration system for front-end/back-end
 
-### POST - MVP
+### Post-MVP
 
 **Front-End**
 
@@ -40,3 +40,5 @@
 **Back-End**
 
 - [ ] Implement fuzzy search/more robust secondary search call
+
+(*Optional*)
