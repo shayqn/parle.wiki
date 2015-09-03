@@ -11,8 +11,8 @@
 - [ ] Comment CSS
 - [ ] Comment JS
 - [ ] Implement browserify/code compilation
-- [ ] (*Convert to SASS*)
-- [ ] (*Reorganize JS files*)
+- [ ] \(*Convert to SASS*\)
+- [ ] \(*Reorganize JS files*\)
 
 **Back-End**
 
