@@ -16,12 +16,12 @@
 
 **Back-End**
 
-- [ ] Create routes
-- [ ] Switch to dictionary cursor?
-- [ ] Create JSON endpoints (read-only)
-- [ ] Create politician endpoint
+- [x] Create routes
+- [x] Switch to dictionary cursor?
+- [x] Create JSON endpoints (read-only)
+- [x] Create politician endpoint
 - [ ] Create politician query
-- [ ] Create bill endpoint
+- [x] Create bill endpoint
 - [ ] Create bill query
 
 **General**
