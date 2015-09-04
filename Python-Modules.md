@@ -1,7 +1,7 @@
 Here’s a file-by-file breakdown of what’s going on.
 
 ## parle.py
-### defines the routes, calls the appropriate functions, and declares/runs the app
+### defines the routes, and declares/runs the app
 
 This module (file) has really been slimmed down to just be a central controller. All logic that doesn’t directly have to do with the Flask app itself or the routes has been organized into the files below. It imports functions as it needs them from those other modules. It should be pretty easy to follow along - the only changes I’d imagine we’d be making to this for a while are adding routes if necessary. The routes that take IDs also now specify a type for the ID (<int:).
 
