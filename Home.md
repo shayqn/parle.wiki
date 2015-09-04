@@ -1,8 +1,12 @@
 ## Task List
 
+Current Front Priority: Building the politician profile components.
+
+Current Backend Priority: Writing the data retrieval functions for the politician profile components
+
 ### Pre-MVP
 
-**Front-End**
+**Frontend**
 
 - [ ] Build profile interface
 - [ ] Create bill search/filter
@@ -16,7 +20,7 @@
 - [ ] \(*Convert to SASS*\)
 - [x] \(*Reorganize JS files*\)
 
-**Back-End**
+**Backend**
 
 - [x] Create routes
 - [x] Switch to dictionary cursor?
@@ -33,14 +37,14 @@
 
 ### Post-MVP
 
-**Front-End**
+**Frontend**
 
 - [ ] Save previous states
 - [ ] Link to backend fuzzy search
 - [ ] React Native?
 - [ ] Improve initial results list mechanism
 
-**Back-End**
+**Backend**
 
 - [ ] Implement fuzzy search/more robust secondary search call
 - [ ] Improve initial results list mechanism
