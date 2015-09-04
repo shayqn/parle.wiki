@@ -1,8 +1,8 @@
 ## Task List
 
-Current Front Priority: Building the politician profile components.
+**Current Front Priority:** Building the politician profile components.
 
-Current Backend Priority: Writing the data retrieval functions for the politician profile components
+**Current Backend Priority:** Data retrieval functions for the politician profile components
 
 ### Pre-MVP
 
