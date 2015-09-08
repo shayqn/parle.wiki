@@ -26,9 +26,9 @@
 - [x] Switch to dictionary cursor?
 - [x] Create JSON endpoints (read-only)
 - [x] Create politician endpoint
-- [ ] Create politician query
+- [x] Create politician query
 - [x] Create bill endpoint
-- [ ] Create bill query
+- [x] Create bill query
 
 **General**
 
@@ -48,5 +48,7 @@
 
 - [ ] Implement fuzzy search/more robust secondary search call
 - [ ] Improve initial results list mechanism
-
+- [ ] additional bill query to display info on how many votes from each party
+- [ ] additional politician query to display overall participation / absent votes as well as % agreement with party
+n
 (*Optional*)
