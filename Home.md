@@ -8,16 +8,16 @@
 
 **Frontend**
 
-- [ ] Build profile interface
-- [ ] Create bill search/filter
-- [ ] Create bill/vote component
+- [x] Build profile interface
+- [x] Create bill search/filter
+- [x] Create bill/vote component
 - [ ] Mobile tweaks for SearchBox components
 - [ ] Mobile tweaks for ProfileBox components
 - [ ] URL routing
 - [ ] Comment CSS
 - [ ] Comment JS
 - [ ] Implement browserify/code compilation
-- [ ] \(*Convert to SASS*\)
+- [x] \(*Convert to SASS*\)
 - [x] \(*Reorganize JS files*\)
 
 **Backend**
