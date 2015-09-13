@@ -13,7 +13,7 @@
 - [x] Create bill/vote component
 - [ ] Mobile tweaks for SearchBox components
 - [ ] Mobile tweaks for ProfileBox components
-- [ ] URL routing
+- [x] URL routing
 - [ ] Comment CSS
 - [ ] Comment JS
 - [ ] Implement browserify/code compilation
@@ -32,8 +32,8 @@
 
 **General**
 
-- [ ] Choose and register a name/domain
-- [ ] Integration system for front-end/back-end
+- [x] Choose and register a name/domain
+- [x] Integration system for front-end/back-end
 
 ### Post-MVP
 
